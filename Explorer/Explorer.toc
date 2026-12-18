@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: Explorer
+## Title-zhCN: 探索
+## Notes: Shows the exploration areas (sub-zones) of the zone on the world map, coloured, with names. Toggle on the map or /explorer.
+## Notes-zhCN: 在世界地图上用颜色显示区域内尚未发现的子区域及其边界。
+## Author: Kharon
+## Version: 1.0.0
+## SavedVariables: ExplorerDB
+Data.lua
+Explorer.lua
